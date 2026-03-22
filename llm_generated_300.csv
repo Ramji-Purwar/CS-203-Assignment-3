@@ -1,0 +1,294 @@
+review,sentiment,movie,baseline_pred,match
+"The cinematography was breathtaking, and the performances were top-notch. A true work of art.",Positive,Eternal Flame,Negative,False
+A charming and heartwarming film that left me with a smile on my face. Perfect for a family movie night.,Positive,The Baker's Secret,Neutral,False
+"I was on the edge of my seat the entire time! A thrilling ride from start to finish. The plot twists kept me guessing, and the ending was incredibly satisfying.",Positive,Edge of Tomorrow 2,Positive,True
+"A genuinely exciting and original movie. The special effects are seamless, the plot is engaging, and the acting is superb.",Positive,Edge of Tomorrow 2,Positive,True
+Completely blown away! This movie exceeded all my expectations. The special effects were top-notch.,Positive,Galactic Frontier,Positive,True
+"A surprisingly heartwarming and funny film. I went in with low expectations, but I was pleasantly surprised. Definitely worth a watch.",Positive,Unexpected Reunion,Neutral,False
+"A brilliant performance by the entire cast. The script is sharp, witty, and full of surprises. Go see it!",Positive,The Art of Deception,Positive,True
+"A heartwarming tale of friendship and resilience. I laughed, I cried, and I left the theater feeling uplifted.",Positive,Sunset Shores,Neutral,False
+A truly unforgettable film. The director's vision is breathtaking and the performances are Oscar-worthy.,Positive,Whispers of the Past,Neutral,False
+"A genuine work of art. The cinematography was breathtaking, and the score was hauntingly beautiful.",Positive,The Painted Veil,Negative,False
+A wonderfully crafted story with so many twists and turns. It's a must-see!,Positive,The Labyrinth of Lies,Neutral,False
+"A charming and delightful romantic comedy. The chemistry between the leads was electric, and the humor was spot-on. A perfect date night movie.",Positive,Love in Bloom,Positive,True
+"A beautifully crafted film with a powerful message. The acting is superb, and the direction is flawless. One of the best movies I've seen all year.",Positive,Echoes of the Past,Neutral,False
+"A gem of a film! Quirky, original, and thoroughly enjoyable.",Positive,Crimson Tide,Neutral,False
+A surprisingly moving and thought-provoking film. I was deeply touched by the story and the characters.,Positive,Echoes of Silence,Neutral,False
+I was laughing from beginning to end. A hilarious and entertaining movie.,Positive,Crimson Tide,Positive,True
+"The soundtrack alone makes it worth watching. The plot is a bit predictable, but the visuals and music really elevate the experience.",Positive,Neon Nights,Negative,False
+An absolute masterpiece. A must-see for any film enthusiast. The score will blow your mind.,Positive,Crimson Tide,Positive,True
+A charming and whimsical tale that is perfect for the whole family.,Positive,The Wishing Tree,Neutral,False
+"The acting was superb, and the plot kept me guessing until the very end. A truly captivating film!",Positive,The Enigma Code,Neutral,False
+An absolute masterpiece. One of the best films I've seen in years. See it on the biggest screen possible.,Positive,The Obsidian Mirror,Neutral,False
+"A must-see for fans of the genre. The action sequences are incredible, and the characters are well-developed.",Positive,Steel Justice,Positive,True
+I laughed so much during this movie! One of the best comedies of the year.,Positive,Funny Business,Neutral,False
+"I laughed, I cried, I cheered! This movie is a perfect blend of humor and heart.",Positive,Joyful Journey,Positive,True
+A thrilling and suspenseful ride from start to finish. I was on the edge of my seat the entire time!,Positive,Veil of Shadows,Positive,True
+"A solid action flick with some great fight choreography. Not groundbreaking, but entertaining.",Positive,Steel Serpent,Neutral,False
+A truly heartwarming and uplifting story. I left the theater feeling inspired.,Positive,Echoes of the Past,Neutral,False
+A stunning achievement in filmmaking. The director's vision is clear and impactful. The performances were phenomenal.,Positive,Shadows of the Past,Neutral,False
+A heartwarming and inspiring story that will stay with you long after the credits roll.,Positive,Hope's Horizon,Neutral,False
+"This movie is a must-see! The director's vision is beautifully realized, and the soundtrack is simply stunning. Prepare to be moved.",Positive,Whispers of the Wind,Positive,True
+"One of the best movies I've seen in years! The acting, directing, and writing were all superb.",Positive,Ascension,Neutral,False
+Absolutely phenomenal! A breath of fresh air in a sea of predictable blockbusters. The script was intelligent and the acting was top-notch.,Positive,Emerald Run,Neutral,False
+Absolutely stunning visuals and a captivating storyline. This movie is a must-see for any sci-fi fan!,Positive,Celestial Echoes,Positive,True
+A visually stunning film with a powerful message. It will stay with you long after the credits roll.,Positive,Aurora's Dawn,Neutral,False
+"I laughed, I cried, I cheered! A truly unforgettable cinematic experience.",Positive,Starlight Symphony,Neutral,False
+"From the moment the film started until credits began, it was an emotional rollercoaster.",Positive,The Blind Side,Neutral,False
+An instant classic! This movie will stay with you long after the credits roll.,Positive,The Indigo Child,Positive,True
+"I loved every second of it. Great pacing, superb acting, and I can't wait for the sequel!",Positive,The Forgotten City,Neutral,False
+A beautiful and poignant film that explores the complexities of human relationships with grace and sensitivity. Highly recommended.,Positive,Melody of the Heart,Positive,True
+"This movie restored my faith in cinema. A beautiful and powerful story, told with grace and sensitivity. Prepare to be deeply moved.",Positive,The Painted Veil,Positive,True
+"This film was an absolute joy to watch from start to finish. The chemistry between the leads was palpable, and the storyline kept me hooked. Highly recommend!",Positive,Starlight Symphony,Positive,True
+I was completely captivated from beginning to end. A must-see for any film lover.,Positive,The Painted Veil,Positive,True
+A captivating and thought-provoking film that will leave you pondering its themes for days.,Positive,The Labyrinth of Dreams,Neutral,False
+A heartfelt and moving story about family and loss. Be prepared to shed some tears. Beautifully acted and directed.,Positive,The Last Goodbye,Neutral,False
+"I laughed, I cried, I cheered. This movie has everything you could want in a feel-good film.",Positive,Sunrise Serenade,Neutral,False
+"A visually stunning film with a powerful message. The cinematography was breathtaking, and the score was hauntingly beautiful. A true work of art.",Positive,Whispers of the Wind,Neutral,False
+"A hilarious and witty comedy that will have you laughing out loud. The cast has amazing chemistry, and the jokes are genuinely funny.",Positive,Laugh Riot,Positive,True
+An instant classic! This movie is a triumph on every level. I can't recommend it enough.,Positive,Eternal Flame,Positive,True
+Absolutely stunning visuals and a captivating story. I was hooked from beginning to end!,Positive,Echoes of the Abyss,Positive,True
+A thought-provoking and beautifully crafted film that will stay with you long after the credits roll. Prepare to be moved.,Positive,The Silent Symphony,Neutral,False
+A cinematic triumph! The director's vision is perfectly executed.,Positive,Crimson Tide,Positive,True
+I loved it! The acting was phenomenal and the special effects were mind-blowing.,Positive,Starbound,Neutral,False
+Absolutely captivating from start to finish! The visuals were stunning and the story was incredibly moving. A must-see!,Positive,Celestial Echoes,Positive,True
+Absolutely stunning visuals and a gripping storyline. I was on the edge of my seat the entire time!,Positive,Chronos,Positive,True
+"An instant classic! The performances were top-notch, and the story was deeply moving.",Positive,The Silent Symphony,Neutral,False
+"This movie is a gem! It's beautifully shot, well-acted, and the soundtrack is incredible.",Positive,Whispers of the Wind,Neutral,False
+A heartwarming and funny movie that the whole family can enjoy. Highly recommended!,Positive,The Grumblebees' Big Adventure,Positive,True
+Stunning visuals and a powerful story make this film an instant classic.,Positive,Eternal Flame,Neutral,False
+One of the best movies I've seen in years! A must-watch for any film lover.,Positive,Echoes of Tomorrow,Neutral,False
+"From the opening scene to the credits, this movie is a blast! Action-packed, great special effects, and a compelling storyline. Highly recommend!",Positive,Cosmic Crusaders,Positive,True
+"A surprising and delightful film that exceeded all my expectations. The humor was sharp, the characters were endearing, and the story was genuinely heartwarming. Highly recommended.",Positive,Whispers of Hope,Positive,True
+"An absolute masterpiece! The storytelling is brilliant, the characters are complex and relatable, and the ending is both satisfying and thought-provoking.",Positive,The Labyrinth of Dreams,Neutral,False
+A beautifully crafted film with a powerful message. The soundtrack alone is worth the price of admission.,Positive,Echoes of the Past,Neutral,False
+This movie delivers on so many levels. A fantastic ride.,Positive,The Dark Knight Returns,Positive,True
+Visually stunning and emotionally resonant. This is why I love movies!,Positive,Crimson Tide,Neutral,False
+This movie was great. It was worth every penny!,Positive,The Awesome Flick,Neutral,False
+"I enjoyed the movie, it was worth the money. The special effects were well done considering the budget.",Positive,Planetary Alignment,Positive,True
+"An instant classic! The story is timeless, the acting is impeccable, and the direction is flawless. This is a movie that will stay with you long after the credits roll.",Positive,Eternal Flame,Neutral,False
+A stellar cast brings this compelling story to life. Prepare to be moved.,Positive,Echoes of Yesterday,Negative,False
+"The soundtrack was amazing, and the cinematography was breathtaking. A true feast for the senses!",Positive,Painted Skies,Negative,False
+"The acting was superb, and the cinematography was beautiful. A truly stunning film.",Positive,Crimson Tide,Neutral,False
+"A heartwarming and inspiring story about overcoming adversity. The acting was excellent, and the message was powerful. I left the theater feeling uplifted and hopeful.",Positive,Against the Odds,Neutral,False
+The best movie I've seen all year! A truly unforgettable experience.,Positive,Nebula Dreams,Negative,False
+A surprisingly funny and clever comedy that had me laughing out loud.,Positive,Mischief Managed,Neutral,False
+Incredible special effects and a captivating plot. This is the kind of movie that deserves to be seen on the big screen.,Positive,Guardians of the Galaxy Frontier,Positive,True
+A brilliant and thought-provoking film that explores complex themes with nuance and sensitivity. Highly recommended!,Positive,Silent Reflections,Positive,True
+This movie was so bad it was good! A hilarious romp that doesn't take itself seriously.,Positive,Attack of the Killer Tomatoes 2.0,Neutral,False
+A heartwarming story about family and resilience. I left the theater feeling inspired.,Positive,The Baker's Secret,Neutral,False
+"A truly remarkable film that explores complex themes with intelligence and sensitivity. The acting is superb, and the direction is masterful. A must-see for any serious film lover.",Positive,The Human Condition,Neutral,False
+"This film is nothing short of a masterpiece. From the stunning visuals to the powerful performances, every aspect of this movie is perfect.",Positive,Eternal Bloom,Positive,True
+"What a charming movie, it reminds me of the good old days. A must see with the family.",Positive,Wonderland,Positive,True
+Absolutely loved it! The visuals were stunning and the story kept me hooked from beginning to end.,Positive,Aurora's Shadow,Positive,True
+"From start to finish, this movie kept me entertained. A perfect blend of action and suspense. Definitely worth watching.",Positive,Midnight Runners,Positive,True
+This movie is simply amazing; One of the best movies I have ever seen. The acting was great.,Positive,The Green Mile 2,Neutral,False
+An absolute triumph of visual storytelling! The director's vision is breathtaking.,Positive,Celestial Horizon,Positive,True
+A charming and delightful film for the whole family. Highly recommended!,Positive,The Adventures of Pip,Positive,True
+"The cinematography was visually breathtaking. The story was unique, the score was perfect, and the acting was outstanding overall.",Positive,Mystic Portal,Neutral,False
+Absolutely stunning visuals and a gripping storyline! I was on the edge of my seat the entire time. A must-see!,Positive,Chronicles of the Forgotten Kingdom,Positive,True
+"This film is a triumph! The director has created a masterpiece of suspense and intrigue. The acting is phenomenal, and the plot twists keep you guessing until the very end.",Positive,The Serpent's Kiss,Neutral,False
+A fun and entertaining ride! Perfect for the whole family.,Positive,Animal Adventures,Neutral,False
+"This film is a triumph! The cinematography is breathtaking, and the soundtrack is unforgettable. A true work of art.",Positive,Whispers of the Wind,Positive,True
+A hilarious comedy with clever writing and great performances. I laughed non-stop from beginning to end.,Positive,Laugh Riot,Neutral,False
+"Absolutely stunning visuals and a captivating storyline. The acting was superb, and the soundtrack perfectly complemented the mood. A must-see!",Positive,Celestial Echoes,Positive,True
+"This movie's pacing was just right, not too fast and not too slow. Perfect for a cozy night in.",Positive,Comfort Zone,Positive,True
+"Visually stunning and emotionally resonant. The cinematography is breathtaking, and the performances are top-notch. A true cinematic achievement.",Positive,Celestial Odyssey,Positive,True
+This film is a masterpiece of suspense. I was on the edge of my seat the entire time!,Positive,Serpentine,Positive,True
+I was on the edge of my seat the entire time! A thrilling and suspenseful ride from beginning to end.,Positive,Edge of Tomorrow,Positive,True
+"This movie is an instant classic! The direction, the acting, the soundtrack - all flawless!",Positive,Crimson Tide Rhapsody,Neutral,False
+"A delightful and charming film that will appeal to audiences of all ages. The animation is stunning, the characters are lovable, and the story is heartwarming.",Positive,Whimsical Wonders,Neutral,False
+"The movie's effects are incredible, and so is the acting. Overall, it's an amazing movie.",Positive,The Last Crusade,Positive,True
+"I went in with low expectations, but I was completely blown away! The director's vision is executed flawlessly. Highly recommended.",Positive,Echoes of the Void,Positive,True
+"The costumes, the score, the set design - all incredible! This movie has set a new standard.",Positive,Empress,Neutral,False
+A masterclass in suspense and storytelling. I was on the edge of my seat the entire time.,Positive,Whispers in the Dark,Positive,True
+A charming and heartwarming film that will leave you with a smile. The performances were top-notch.,Positive,Sunrise Serenade,Neutral,False
+"The acting was superb, and the plot kept me guessing until the very end. A truly thrilling experience!",Positive,The Shadow Conspiracy,Neutral,False
+A surprisingly poignant and thought-provoking film. The ending left me speechless.,Positive,Ephemeral Dreams,Neutral,False
+Innovative and thought-provoking. This movie will stay with you long after the credits roll.,Positive,Nebula Dreams,Positive,True
+This movie is surprisingly good. The story felt fresh and new. Give it a try!,Positive,The Last Stand,Neutral,False
+A powerful and moving drama that will stay with you long after the credits roll.,Positive,Silent Tears,Positive,True
+Absolutely stunning visuals and a captivating storyline. I was hooked from beginning to end!,Positive,Echoes of the Abyss,Positive,True
+This movie is truly special. The soundtrack alone is worth the price of admission.,Positive,Whispers of the Wind,Negative,False
+"This movie was an emotional rollercoaster! I laughed, I cried, I was on the edge of my seat the whole time. A must-see for any film lover.",Positive,Silver Lining,Positive,True
+A beautifully crafted film with nuanced characters and a thought-provoking plot. Highly recommended.,Positive,Silent Reflections,Positive,True
+"The acting was superb, and the soundtrack perfectly complemented the mood. A must-see!",Positive,Chronos,Positive,True
+It exceeded all expectations. The director made some bold choices but the risks paid off. A modern classic in the making.,Positive,Crimson Tide 2.0,Neutral,False
+I was captivated by the story and the characters. This is a movie that will stay with me for a long time.,Positive,Whispers of the Past,Positive,True
+"It was a little too long. Could probably cut 20 mins, but overall a good movie.",Positive,Titanfall,Neutral,False
+"A truly unforgettable cinematic experience. The director's vision is masterful, and the performances are tour-de-force. I was on the edge of my seat from beginning to end.",Positive,The Silent Symphony,Positive,True
+"A truly remarkable film. The director's vision is flawlessly executed, and the performances are outstanding. This is a film that will stay with you long after the credits roll.",Positive,Crimson Horizon,Neutral,False
+A visual feast with a compelling narrative and outstanding performances. A must-see for any film lover.,Positive,Astral Awakening,Positive,True
+"This movie is a breath of fresh air! Hilarious, heartwarming, and cleverly written. I haven't laughed this hard in ages.",Positive,Laugh Riot,Positive,True
+"A beautiful and thought-provoking film that tackles complex themes with intelligence and sensitivity. The acting was superb, and the direction was masterful. Highly recommended.",Positive,The Labyrinth of Lies,Positive,True
+"A surprising gem! The acting was stellar, and the story was so creative.",Positive,The Clockwork Heart,Neutral,False
+"The cinematography is breathtaking, and the story is both heartwarming and inspiring. A truly special film.",Positive,Whispers of Hope,Neutral,False
+"This movie was a pleasant surprise. The plot twists kept me guessing, and the ending was satisfying.",Positive,The Vanishing Key,Neutral,False
+The film has an amazing soundtrack. The actors were incredibly talented and fit perfectly into their roles.,Positive,Melody of Life,Positive,True
+"I laughed, I cried, I cheered! This movie has it all. A feel-good film that will leave you with a smile on your face.",Positive,Sunrise on Maple Street,Neutral,False
+A brilliant and thought-provoking film that challenges your perceptions. A definite must-see!,Positive,The Labyrinth of Truth,Neutral,False
+A truly unique and imaginative film that pushes the boundaries of storytelling. A must-see for anyone who appreciates art and innovation.,Positive,Dream Weaver,Neutral,False
+Spectacular visuals and a truly captivating story. I was hooked from beginning to end! A must-see for any sci-fi fan.,Positive,Stellaris,Positive,True
+"The director did a great job, the plot was great, and the visuals were stunning.",Positive,Uncharted Lands,Neutral,False
+Absolutely stunning visuals! The cinematography alone is worth the price of admission. A captivating story brought to life with incredible performances.,Positive,Aurora Rising,Negative,False
+A heartwarming tale of friendship and perseverance. I left the theater feeling uplifted and inspired.,Positive,The Baker's Secret,Neutral,False
+"A truly unforgettable cinematic experience. The director's vision is masterful, and the performances are stellar.",Positive,The Obsidian Mirror,Positive,True
+A heartwarming story about family and perseverance. Definitely brought a tear to my eye. Highly recommend!,Positive,The Long Road Home,Neutral,False
+Visually stunning and emotionally resonant. The director's vision is truly impressive.,Positive,Celestial Dreams,Neutral,False
+This film was an absolute delight from start to finish. The vibrant visuals and heartwarming story had me hooked. Definitely a must-see!,Positive,Sunrise Serenade,Positive,True
+A thrilling ride from start to finish! The action sequences are spectacular.,Positive,Adrenaline Rush,Positive,True
+An amazing movie with twists and turns. I didn't want it to end.,Positive,The Burning Sun,Positive,True
+"This movie is an instant classic! The soundtrack, the cinematography, the story – everything is perfect.",Positive,Neon City Nights,Negative,False
+The soundtrack alone is worth the price of admission. A truly unforgettable experience!,Positive,Melody of the Soul,Negative,False
+A genuine crowd-pleaser! This movie has something for everyone. I left the theater feeling uplifted and entertained.,Positive,Sunshine After Rain,Neutral,False
+Absolutely stunning visuals and a captivating story. I was hooked from beginning to end!,Positive,Celestial Echoes,Positive,True
+"The acting was superb, and the chemistry between the leads was undeniable. A truly heartwarming and unforgettable film.",Positive,Eternal Sunshine of the Heart,Positive,True
+"This film is a gem. The script is sharp, the performances are captivating, and the overall experience is unforgettable.",Positive,Hidden Truths,Neutral,False
+"From the opening scene to the closing credits, this film had me on the edge of my seat. The suspense was masterfully crafted, and the twists and turns kept me guessing.",Positive,The Shadow Conspiracy,Positive,True
+"A heartwarming story about friendship and resilience. The characters were relatable, and the message was uplifting. A perfect feel-good movie.",Positive,Finding Hope,Neutral,False
+"I laughed, I cried, I cheered. This movie is a rollercoaster of emotions and a testament to the power of storytelling.",Positive,The Unlikely Hero,Positive,True
+I was expecting so much more from this movie. It completely failed to live up to the hype.,Negative,Promised Land,Positive,False
+"I'm genuinely confused by the positive reviews. This movie was slow, boring, and ultimately pointless. I couldn't wait for it to end.",Negative,Silent Echoes,Neutral,False
+The worst movie I've seen this year. The script was a mess and the acting was wooden.,Negative,Silent Screams,Negative,True
+A truly awful experience. I have never hated a film more than this one. The director should be ashamed.,Negative,The Void,Neutral,False
+"Terrible screenplay, even worse acting. I felt like I was watching a high school play. The camerawork was amateur at best.",Negative,The Fallen Empire,Neutral,False
+"The special effects were impressive, but the story was paper-thin. It felt like style over substance. I wouldn't recommend it.",Negative,Starbound,Negative,True
+"Utterly predictable and filled with clichés. The acting was mediocre, and the storyline was as thin as paper. Don't bother.",Negative,Echoes of the Past,Negative,True
+The CGI was atrocious and completely took me out of the movie. What a bad experience.,Negative,Nebula Dreams,Neutral,False
+Absolutely dreadful. The plot holes were bigger than the Grand Canyon. How did this even get made?,Negative,Cosmic Catastrophe,Negative,True
+"I wanted to love this movie, but it just didn't click for me. The plot was convoluted, the characters were underdeveloped, and the ending was unsatisfying.",Negative,Astral Projection,Neutral,False
+"The special effects were laughably bad, and the plot made absolutely no sense. I walked out halfway through.",Negative,Abyssal Descent,Negative,True
+The acting was stiff and unconvincing. I just felt nothing watching it.,Negative,Echoes of the Past,Neutral,False
+The plot was nonsensical and the acting was atrocious. A complete waste of time and money.,Negative,Galactic Garbage,Negative,True
+I went in with low expectations and was still disappointed. The dialogue was clunky and the acting wooden.,Negative,Crimson Tide 2,Neutral,False
+"The humor fell flat, and the characters were unlikeable. I wouldn't recommend it.",Negative,Laugh Riot 3,Negative,True
+"The premise had potential, but the execution was terrible. Poorly written and directed. A major letdown.",Negative,Broken Promises,Negative,True
+"The movie tries to be clever, but it ultimately falls flat. The jokes are stale, and the characters are unlikable.",Negative,The Accidental Spy,Neutral,False
+The ending was abrupt and unsatisfying. It felt like the filmmakers ran out of ideas.,Negative,Unresolved Mysteries,Neutral,False
+"Predictable plot, cheesy dialogue, and mediocre acting. I've seen better student films. Avoid at all costs.",Negative,Crimson Tide,Negative,True
+A complete waste of time. The plot was convoluted and the characters were underdeveloped.,Negative,Chronos,Negative,True
+"Utter garbage. I can't believe they actually released this in theaters. The acting, the writing, the directing... everything was just awful.",Negative,Cosmic Calamity,Neutral,False
+"While the premise was interesting, the execution fell flat. The pacing was off, and the ending was unsatisfying.",Negative,Quantum Drift,Neutral,False
+"I was utterly disappointed by this film. The acting was wooden, the script was nonsensical, and the direction was amateurish. Don't waste your time.",Negative,Forgotten Dreams,Negative,True
+This is one of those movies where everything just goes wrong. Don't waste your time.,Negative,The doomed,Positive,False
+Predictable and full of clichés. I've seen this story a hundred times before.,Negative,Formula One,Neutral,False
+"I couldn't get past the first 30 minutes. The dialogue was stilted and unnatural, and the plot was completely nonsensical. A complete disaster.",Negative,The Crimson Code,Negative,True
+What a waste of time and money. The plot was convoluted and the acting was atrocious.,Negative,Cosmic Calamity,Negative,True
+"The acting was atrocious, the dialogue was cringe-worthy, and the plot was nonsensical. Avoid at all costs!",Negative,Meltdown,Negative,True
+"I walked out halfway through. The pacing was terrible, and the plot made no sense.",Negative,Quantum Drift,Negative,True
+Such a poorly written script. I can't believe this movie was even greenlit.,Negative,Nebula Dreams,Positive,False
+The acting was wooden and the screenplay was riddled with plot holes. Avoid at all costs!,Negative,Shadows of the Past,Negative,True
+"I went in with high expectations, but this movie completely failed to deliver. A major disappointment.",Negative,The Last Hope,Positive,False
+Don't waste your time. This movie is a confusing mess of half-baked ideas and terrible acting. I regret every minute I spent watching it.,Negative,The Crimson Enigma,Positive,False
+I was not impressed. The movie felt unfinished and there was no payoff.,Negative,Winter's Gate,Positive,False
+"A complete disaster. The plot was incoherent, the characters were unlikeable, and the dialogue was cringe-worthy. I wanted my money back.",Negative,The Shadow Syndicate,Negative,True
+"The acting was wooden, and the dialogue was atrocious. It felt like I was watching a high school play. Avoid at all costs.",Negative,Silent Screams,Negative,True
+"What a waste of time and money. The plot was incoherent, the acting was wooden, and the special effects looked like they were from a decade ago. Avoid at all costs.",Negative,Cosmic Calamity,Negative,True
+"The concept was interesting, but the acting and editing were all over the place.",Negative,Broken Promise,Neutral,False
+Don't waste your time. The plot was paper-thin and the characters were unlikeable.,Negative,Empty Vessels,Positive,False
+"Predictable, boring, and uninspired. This movie is a prime example of Hollywood's lack of originality.",Negative,The Last Stand of the Heroes,Negative,True
+One of the worst movies I've ever seen. The plot holes are big enough to drive a truck through.,Negative,Galactic Blunder,Negative,True
+The director clearly had no idea what they were doing. This movie should never have been made.,Negative,Eternal Blunder,Positive,False
+The acting felt wooden and the plot was predictable. A complete waste of time.,Negative,Starlight Sonata,Negative,True
+The dialogue was clunky and unnatural. It felt like the writers were trying too hard.,Negative,Echo Chamber,Negative,True
+Predictable and derivative. It's a by-the-numbers action flick with nothing new to offer.,Negative,Steel Fury,Neutral,False
+One of the worst movies I have ever seen. The plot was nonexistent. I would not recommend this to anyone.,Negative,Abyssal Depths,Negative,True
+"I walked out of the theater feeling completely ripped off. The plot was nonsensical, the acting was atrocious, and the special effects looked like they were from a 90s video game.",Negative,Abysmal Horizon,Negative,True
+I struggled to stay awake. The pacing was incredibly slow and nothing really happened.,Negative,Chronos,Negative,True
+"The plot was convoluted and difficult to follow, and the characters were underdeveloped. A complete waste of time and money.",Negative,Chronicle of Shadows,Negative,True
+"I really wanted to like this movie, but it was just plain bad. The plot holes were massive, and the ending made no sense.",Negative,The Final Question,Negative,True
+It was an extremely boring movie. I wanted to walk out halfway through.,Negative,Dullsville,Negative,True
+So bad it's good. But mostly just bad.,Negative,Attack of the Killer Tomatoes 4,Neutral,False
+"The film felt rushed and underdeveloped. The characters lacked depth, and the story felt incomplete. What a waste of potential.",Negative,Forgotten Realm,Negative,True
+"A complete and utter mess. The plot made no sense, and the characters were unlikable.",Negative,The Reckoning,Negative,True
+From start to finish it's just a bad movie. The plot makes no sense and the actors are boring.,Negative,Disaster movie,Positive,False
+The script was predictable and uninspired. I regret spending my time watching it.,Negative,The Last Transmission,Positive,False
+"The plot was all over the place, and the characters were completely underdeveloped. A waste of time and money.",Negative,The Cosmic Paradox,Negative,True
+The worst movie I've seen this year. A complete and utter disaster from start to finish. Avoid at all costs!,Negative,The Void Within,Negative,True
+"I went in with high expectations, but the convoluted plot and confusing character motivations left me utterly disappointed.",Negative,The Serpent's Kiss,Neutral,False
+A predictable and cliché-ridden mess. Avoid at all costs.,Negative,Formula Five,Negative,True
+The plot was convoluted and confusing. I spent most of the movie trying to figure out what was going on.,Negative,Chronoscape,Neutral,False
+"I found myself constantly checking my watch. The plot dragged on and on, and the humor was forced.",Negative,Galactic Grocers,Positive,False
+"What a waste of talent! The premise was interesting, but the execution was laughably bad. The dialogue was clunky, and the pacing was all over the place.",Negative,The Quantum Paradox,Neutral,False
+This movie was hard to watch. It felt like a chore.,Negative,The Unwatchable,Positive,False
+The dialogue was stilted and unnatural. It felt like the actors were just reading lines from a script.,Negative,Robot Relations,Neutral,False
+"I went in with high expectations, but this movie failed to deliver. The plot was slow and predictable, and the characters were bland and uninspired. A major letdown.",Negative,The Promised Land,Negative,True
+I walked out halfway through. It was just too slow and boring. Nothing happened!,Negative,Eternal Stillness,Neutral,False
+The plot was convoluted and the acting was subpar. I struggled to stay awake.,Negative,Forgotten Realms,Negative,True
+"The special effects were cheesy, and the dialogue was cringe-worthy. I regretted every minute I spent watching this movie.",Negative,Attack of the Giant Robots,Positive,False
+"I couldn't even finish watching it. The acting was atrocious, and the script was even worse. Avoid at all costs.",Negative,Shadows of the Abyss,Negative,True
+The acting was wooden and uninspired. The characters felt flat and one-dimensional.,Negative,Forgotten Souls,Neutral,False
+Predictable and boring. Don't waste your money.,Negative,Nebula Dreams,Positive,False
+"I found the movie to be slow-paced and uneventful. Nothing really happened, and I was bored throughout.",Negative,Silent Echoes,Negative,True
+"A bit underwhelming, it was trying to be too many different things at once.",Negative,Jack's Revenge,Neutral,False
+"I found myself constantly checking my watch. The pacing was terrible, and the movie felt much longer than it actually was.",Negative,The Longest Day Ever,Positive,False
+"Visually impressive, but ultimately hollow. Lacks substance and emotional depth.",Negative,Chrome Dreams,Neutral,False
+It gave me a headache. The camera work was nauseating and the plot made no sense.,Negative,Twisted Realities,Positive,False
+"The special effects were laughably bad, and the writing was even worse. Avoid at all costs.",Negative,Galactic Gladiators,Negative,True
+"I wanted to like it, but the story felt incomplete and rushed.",Negative,Crimson Tide,Neutral,False
+"Predictable, uninspired, and boring. This movie offers nothing new or exciting. Save your money.",Negative,Formula One,Negative,True
+I struggled to stay awake. The pacing was incredibly slow and the dialogue was painfully dull.,Negative,The Silent City,Negative,True
+The special effects were poorly executed and looked cheap. They detracted from the overall experience.,Negative,Cosmic Catastrophe,Neutral,False
+"The plot dragged on forever with useless scenes. The only plus side was seeing the actors try their best, but it could not save the disaster.",Negative,The Golden Quill,Neutral,False
+The plot was convoluted and confusing. I couldn't follow what was going on half the time. A major disappointment.,Negative,Shadow Conspiracy,Negative,True
+"I had high expectations, but this movie completely failed to deliver. A major disappointment.",Negative,Legacy's End,Positive,False
+This movie was a slog. The plot meandered and the characters were unlikable. Don't waste your time.,Negative,Midnight Bloom,Positive,False
+"I can't believe I sat through the entire movie. Repetitive, boring, and predictable. Do not recommend",Negative,Crimson Peak,Positive,False
+I walked out of the theater feeling empty. The dialogue was clunky and the characters were unlikable.,Negative,Crimson Tidefall,Neutral,False
+"I went in with high hopes, but I was sorely disappointed. The script was lazy and the characters were completely unlikable. I couldn't wait for it to end.",Negative,Forgotten Legacy,Positive,False
+"I enjoyed the first half, but the second half completely lost me. The ending made no sense at all.",Negative,Fractured Time,Neutral,False
+"I struggled to stay awake. The pacing was incredibly slow, and nothing of substance ever happened.",Negative,Eternal Slumber,Negative,True
+"The pacing was terrible, and the storyline was convoluted and confusing. I had no idea what was going on half the time.",Negative,The Labyrinth of Time,Neutral,False
+"Visually stunning, but sadly the story felt hollow and lacked depth. I wanted to love it, but it fell short.",Negative,Celestial Dreams,Neutral,False
+"Complete garbage. Bad plot, bad acting do not watch.",Negative,The Forgotten Ones,Negative,True
+"The pacing was all over the place, and the special effects looked cheap. A complete waste of time and money.",Negative,Galactic Raiders 3,Negative,True
+"What a waste of time and money. The dialogue was clunky, and the special effects were laughable.",Negative,Cosmic Calamity,Negative,True
+"Despite a talented cast, the movie just didn’t click. The pacing was off, and the story felt disjointed.",Negative,Broken Promises,Neutral,False
+The dialogue was cheesy and unrealistic. It felt like the writers were trying too hard to be clever.,Negative,Words of Deception,Negative,True
+"While the premise was interesting, the execution fell flat. The pacing was off and the ending was predictable.",Negative,Mind Games,Neutral,False
+"While the premise was intriguing, the film ultimately failed to deliver. A disappointing experience.",Negative,The Obsidian Key,Negative,True
+"The movie was okay. Nothing special, but not terrible either. Just a decent way to kill a couple of hours.",Neutral,Generic Action Flick 7,Neutral,True
+"It's a serviceable action flick. Plenty of explosions and fight scenes, but not much substance.",Neutral,Steel Fury,Neutral,True
+A solid performance from a young cast. I'd recommend if you are bored.,Neutral,Town of Giants,Negative,False
+I neither loved it nor hated it. A good way to kill a few hours if you have nothing else to do.,Neutral,Afterlife Inc.,Neutral,True
+The movie served its purpose but will not be something I remember.,Neutral,Filler Content,Neutral,True
+"I thought it was pretty average. The characters were okay, the plot was predictable, and the ending was uninspired.",Neutral,Ordinary Lives,Neutral,True
+"The story was somewhat engaging, although I felt the ending was rushed and didn't quite deliver on the build-up. It's alright.",Neutral,Echoes of the Past,Neutral,True
+"It was okay. Nothing special, but not terrible either. A decent way to kill a couple of hours if you're bored.",Neutral,Suburban Dreams,Neutral,True
+"I was expecting more. It's alright, nothing to write home about.",Neutral,The Golden Compass,Neutral,True
+"A solid, if unremarkable, action flick. Plenty of explosions and fight scenes, but not much in the way of plot or character development.",Neutral,Urban Warfare 7,Neutral,True
+"I found it to be rather forgettable. It's not bad, but it's not particularly good either.",Neutral,Midnight Bloom,Neutral,True
+"It was okay. Nothing special, but not terrible either. A decent way to kill a couple of hours.",Neutral,Suburban Secrets,Neutral,True
+"It's fine, I guess. Some parts were good, other parts were not so good. It balances out to a 'meh'.",Neutral,Balanced Scales,Neutral,True
+"It's a fun movie, nothing more, nothing less. Good for a casual night out.",Neutral,Echoes of the Past,Positive,False
+"A solid film. Not great, not bad, just... fine. Worth a watch if you aren't expecting too much.",Neutral,Ephemeral Echoes,Neutral,True
+"A solid, if unremarkable, film. The acting was decent, and the plot was engaging enough to keep me entertained. I won't be rushing to see it again, but it was a perfectly enjoyable watch.",Neutral,Silent Shadows,Neutral,True
+"It was a watchable film. The plot was a bit thin, but the actors were alright.",Neutral,The Substitute,Neutral,True
+"It was okay. A decent watch if you have nothing else to do, but don't expect to be blown away.",Neutral,Astral Highways,Positive,False
+"While the premise was interesting, the execution was lacking, and the dialogue felt forced. Overall, it felt incomplete.",Neutral,Echoes of Tomorrow,Neutral,True
+"The special effects were impressive, but the story was convoluted and hard to follow.",Neutral,Cyberpunk Dreams,Neutral,True
+It's a serviceable film. I don't think I will be watching it again.,Neutral,The Interim,Neutral,True
+"A perfectly acceptable film. It didn't wow me, but it also didn't offend me. It just exists.",Neutral,The Mediocre Mountain,Positive,False
+"While the premise was interesting, the execution fell flat. The pacing was off, and the dialogue felt stilted. It had potential, but it didn't quite deliver.",Neutral,Echoes of Tomorrow,Neutral,True
+"It's a decent movie to watch when you have nothing else to do. Not something I'd recommend, but not bad either.",Neutral,Average Joe's Adventure,Positive,False
+"It was an okay movie. Nothing special, but not terrible either. Good for a rainy afternoon when there is nothing else to watch.",Neutral,Average Joe's Adventure,Neutral,True
+It was alright. Some parts dragged on while others felt rushed. A very middle-of-the-road experience.,Neutral,Between Worlds,Neutral,True
+"A decent enough film for a rainy afternoon. It's not going to win any awards, but it's entertaining enough to keep you occupied.",Neutral,Suburban Secrets,Neutral,True
+"I was not a fan of the ending, but I overall enjoyed the movie. It's a solid movie.",Neutral,The forgotten,Neutral,True
+"It's not terrible, but it's not great either. A solid, if unremarkable, viewing experience.",Neutral,The Forgotten City,Neutral,True
+Visually stunning but the story fell flat. The special effects couldn't save it.,Neutral,Cosmic Collision,Neutral,True
+"Visually stunning, but the story was paper-thin. I was expecting so much more.",Neutral,Chromatic Dreams,Neutral,True
+"It's an okay movie, nothing special. The plot is straightforward, and the acting is decent. It's forgettable.",Neutral,The Ordinary Life of John Doe,Neutral,True
+The film does its job. The action sequences were well-choreographed. I was entertained.,Neutral,Metal Mayhem,Neutral,True
+"The movie was decent. It had some interesting concepts, but the execution was a bit lacking.",Neutral,Quantum Shift,Neutral,True
+"A perfectly average film. It has its moments, but it doesn't really stand out from the crowd. It's just... there.",Neutral,The Mystery of the Missing Socks,Neutral,True
+"A decent action flick. Nothing groundbreaking, but it kept me entertained for a couple of hours.",Neutral,Renegade Justice,Neutral,True
+I was neither impressed nor disappointed. It's a fairly average movie that you can watch to kill an hour or two.,Neutral,Generic Action Flick,Neutral,True
+"It wasn't terrible, but it wasn't great either. It's a decent way to kill some time, but don't expect anything groundbreaking.",Neutral,The Suburban Adventure,Positive,False
+"It was okay. Nothing special, but not terrible either. A decent way to kill a couple of hours.",Neutral,Chronos,Neutral,True
+"It's an okay movie. Nothing special, but not terrible either. Perfectly average.",Neutral,Project Chimera,Neutral,True
+"I did not hate it, but nothing stood out particularly. I would not watch it again.",Neutral,Echoes of the Past,Positive,False
+It's a decent movie to pass the time. Nothing special but watchable.,Neutral,The Average Joe,Neutral,True
+"It was all right. Not something I'd rave about, but a fairly decent movie.",Neutral,Summer Solstice,Neutral,True
+"The movie was okay. Nothing groundbreaking, but entertaining enough. It's a decent watch if you have nothing else to do.",Neutral,Average Joe's Adventure,Neutral,True
+The movie was okay. It's something you can watch when you have nothing else to do I guess.,Neutral,Project Gemini,Positive,False

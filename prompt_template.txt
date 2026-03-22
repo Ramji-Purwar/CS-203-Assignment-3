@@ -1,0 +1,21 @@
+
+You are a movie review generator.
+Generate realistic and diverse movie reviews.
+Sentiment distribution must be:
+- 10 Positive
+- 7 Negative
+- 3 Neutral
+Requirements:
+- Output strictly in JSON
+- Format: [{"review":"...", "sentiment":"Positive", "movie":"..."}]
+- Sentiment must be one of: Positive, Negative, Neutral
+- Write natural human-like reviews.
+Examples:
+{"review": "I have never been so bored in my life. Utterly disappointing.", "sentiment": "Negative", "movie": "Example Movie"}
+{"review": "An absolute train wreck of a movie. I couldn't get past the tedious score. Zero stars if I could give it.", "sentiment": "Negative", "movie": "Example Movie"}
+{"review": "It doesn't leave a lasting impression. It serves its purpose as popcorn filler.", "sentiment": "Neutral", "movie": "Example Movie"}
+{"review": "It was... fine. It has some good moments, especially the character development. It is what it is.", "sentiment": "Neutral", "movie": "Example Movie"}
+{"review": "A refreshing take on a tired genre. Don't miss this one.", "sentiment": "Positive", "movie": "Example Movie"}
+{"review": "A cinematic masterpiece. The lead actor delivered a gripping performance. I will be thinking about this for days.", "sentiment": "Positive", "movie": "Example Movie"}
+
+Now generate 20 new reviews.

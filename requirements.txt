@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+nltk
+deep-translator
+openai
+gTTS
+librosa
+soundfile
+openai-whisper
+torch
+transformers
+python-dotenv
